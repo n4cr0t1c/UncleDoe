@@ -1,0 +1,5 @@
+requests>=2.31.0
+python-whois>=0.9.4
+dnspython>=2.4.0
+fpdf2>=2.7.0
+colorama>=0.4.6

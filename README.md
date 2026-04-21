@@ -7,7 +7,7 @@
 
 ---
 
-## 🎯 What It Does
+## What It Does
 
 Run a single command and get a complete OSINT dossier on any domain:
 
@@ -31,7 +31,7 @@ The tool aggregates intelligence from **6 public data sources**, applies a **cus
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### 1. Clone the repo
 ```bash
@@ -65,7 +65,7 @@ Get your free API keys (takes ~5 minutes each):
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Basic scan
 ```bash
@@ -103,7 +103,7 @@ Options:
 
 ---
 
-## 🏗️ Architecture — How This Works
+## Architecture — How This Works
 
 ```
 uncdoe.py (CLI Entry Point)
@@ -151,7 +151,7 @@ The scorer evaluates 7 weighted factors and produces a normalized 0–100 score:
 
 ---
 
-## 📄 Sample Report Structure
+## Sample Report Structure
 
 The generated PDF includes:
 
@@ -168,18 +168,15 @@ The generated PDF includes:
 
 ---
 
-## 🛡️ Disclaimer
+## Disclaimer
 
 This tool is intended for **authorized security assessments** and **educational purposes only**. Always obtain proper authorization before scanning domains you do not own. The authors are not responsible for misuse of this tool.
 
 ---
 
-## 📝 License
+## License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## Resume Line
-
-> "Built UncDoe, an automated OSINT reconnaissance tool in Python that aggregates threat intelligence from 6 public data sources (WHOIS, DNS, Shodan, VirusTotal, LeakCheck, Subdomain enumeration), applies a custom 7-factor risk scoring algorithm, and auto-generates a structured PDF threat report — reducing manual recon time by ~80%."
